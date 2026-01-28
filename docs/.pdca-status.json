@@ -1,0 +1,89 @@
+{
+  "version": "2.0",
+  "lastUpdated": "2026-01-28T03:05:44.811Z",
+  "activeFeatures": [
+    "scripts",
+    "landing-test-1"
+  ],
+  "primaryFeature": "landing-test-1",
+  "features": {
+    "scripts": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-01-28T02:59:54.349Z",
+        "lastUpdated": "2026-01-28T02:59:54.728Z"
+      }
+    },
+    "landing-test-1": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-01-28T03:04:48.820Z",
+        "lastUpdated": "2026-01-28T03:04:49.380Z"
+      }
+    }
+  },
+  "pipeline": {
+    "currentPhase": 1,
+    "level": "Dynamic",
+    "phaseHistory": []
+  },
+  "session": {
+    "startedAt": "2026-01-28T02:40:20.145Z",
+    "onboardingCompleted": false,
+    "lastActivity": "2026-01-28T03:05:44.811Z"
+  },
+  "history": [
+    {
+      "timestamp": "2026-01-28T02:59:54.349Z",
+      "feature": "scripts",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-01-28T02:59:54.573Z",
+      "feature": "scripts",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-01-28T02:59:54.728Z",
+      "feature": "scripts",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-01-28T03:04:48.820Z",
+      "feature": "landing-test-1",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-01-28T03:04:48.956Z",
+      "feature": "landing-test-1",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-01-28T03:04:49.241Z",
+      "feature": "landing-test-1",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-01-28T03:04:49.380Z",
+      "feature": "landing-test-1",
+      "phase": "do",
+      "action": "updated"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "setupVersion": "2.1.0",
+  "lastUpdated": "2026-01-28",
+  "appliedFeatures": {
+    "npm-package": true,
+    "tokens-import": false,
+    "claude-md-base": true,
+    "claude-md-component-rules": true,
+    "claude-md-version-management": true,
+    "hook-user-prompt-submit": true,
+    "hook-post-tool-use-contribute": true,
+    "hook-post-tool-use-lint": true,
+    "script-auto-contribute": true,
+    "script-lint-design-rules": true,
+    "script-verify-design-setup": true,
+    "dependabot": true
+  },
+  "changelog": [
+    {
+      "version": "2.1.0",
+      "date": "2026-01-28",
+      "changes": [
+        "버전 기반 상태 추적 추가",
+        "verify-design-setup.sh 스크립트 추가",
+        "CLAUDE.md에 설정 버전 관리 섹션 추가"
+      ]
+    },
+    {
+      "version": "2.0.0",
+      "date": "2025-01-27",
+      "changes": [
+        "컴포넌트 생성 규칙 추가 (기존 코드 참고 금지)",
+        "lint-design-rules.sh 스크립트 추가",
+        "PostToolUse Hook에 lint 자동 실행 추가"
+      ]
+    }
+  ]
+}
