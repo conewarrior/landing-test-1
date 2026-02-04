@@ -25,7 +25,7 @@
   },
   "homepage": "https://github.com/conewarrior/landing-test-1#readme",
   "dependencies": {
-    "@design-geniefy/ui": "^0.0.12",
+    "@design-geniefy/ui": "^0.0.14",
     "@types/node": "^25.0.10",
     "@types/react": "^19.2.10",
     "@types/react-dom": "^19.2.3",
